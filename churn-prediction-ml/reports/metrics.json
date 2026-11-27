@@ -1,0 +1,17 @@
+{
+  "selected_model": "Logistic Regression",
+  "test_roc_auc": 0.8196138422539894,
+  "test_pr_auc": 0.5907239453433186,
+  "baseline_churn_rate": 0.26857142857142857,
+  "chosen_threshold": 0.38999999999999996,
+  "precision_at_threshold": 0.444141689373297,
+  "recall_at_threshold": 0.8670212765957447,
+  "f1_at_threshold": 0.5873873873873874,
+  "test_profit_per_1000_at_threshold": 10471.42857142857,
+  "test_profit_per_1000_contact_everyone": 4171.428571428572,
+  "business_assumptions": {
+    "offer_cost": 20.0,
+    "offer_success_rate": 0.3,
+    "customer_value": 300.0
+  }
+}
